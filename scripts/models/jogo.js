@@ -55,6 +55,8 @@ export class Jogo{
         this.cartaSuperTrunfo.supertrunfo = false;
         this.escolherSuperTrunfo();
         this.turnos = 5;
+        this.jogadores[0].roundsGanhos = 0;
+        this.jogadores[1].roundsGanhos = 0;
 
         imgCartaJogadorUm.src = "../../img/cartavirada.jpeg"
         divAtributo[0].classList.add('display-none')
